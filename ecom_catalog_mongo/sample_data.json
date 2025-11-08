@@ -1,0 +1,67 @@
+{
+  "categories": [
+    {
+      "_id": "64f1c1a1f1c1a1f1c1a1f1c1",
+      "name": "Apparel",
+      "slug": "apparel",
+      "parent": null
+    },
+    {
+      "_id": "64f1c1a1f1c1a1f1c1a1f1c2",
+      "name": "Shoes",
+      "slug": "shoes",
+      "parent": "64f1c1a1f1c1a1f1c1a1f1c1"
+    }
+  ],
+  "products": [
+    {
+      "title": "Classic Tee",
+      "description": "100% cotton t-shirt",
+      "slug": "classic-tee",
+      "categories": [
+        "64f1c1a1f1c1a1f1c1a1f1c1"
+      ],
+      "attributes": {
+        "material": "cotton"
+      },
+      "variants": [
+        {
+          "sku": "TEE-RED-M",
+          "price": 19.99,
+          "attributes": {
+            "color": "red",
+            "size": "M"
+          },
+          "inventory": {
+            "quantity": 42
+          }
+        },
+        {
+          "sku": "TEE-BLU-L",
+          "price": 21.99,
+          "attributes": {
+            "color": "blue",
+            "size": "L"
+          },
+          "inventory": {
+            "quantity": 10
+          }
+        }
+      ],
+      "reviews": [
+        {
+          "user": "alice",
+          "rating": 5,
+          "comment": "Great tee!"
+        }
+      ],
+      "meta": {
+        "brand": "Acme",
+        "tags": [
+          "tshirt",
+          "summer"
+        ]
+      }
+    }
+  ]
+}

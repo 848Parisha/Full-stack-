@@ -1,0 +1,16 @@
+{
+  "name": "product-crud-mongoose",
+  "version": "1.0.0",
+  "description": "A simple Node.js Product CRUD system using MongoDB and Mongoose.",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.6.0",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "nodemon": "^3.0.2"
+  }
+}
